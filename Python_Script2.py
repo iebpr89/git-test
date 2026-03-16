@@ -1,1 +1,1 @@
-This is a second test of git
+This is a second test of git update
